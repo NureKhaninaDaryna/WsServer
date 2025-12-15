@@ -1,0 +1,18 @@
+<div>
+  <div style="margin-bottom:8px;">
+    Name: <input [(ngModel)]="name" />
+    <button (click)="connect()">Connect</button>
+  </div>
+
+  <div style="height:300px; overflow:auto; border:1px solid #ccc; padding:8px; margin-bottom:8px;">
+    <div *ngFor="let m of messages">
+      <b>{{m.from}}:</b> {{m.text}}
+    </div>
+  </div>
+
+  <textarea [(ngModel)]="input" rows="3" style="width:100%"></textarea>
+  <div style="text-align:right; margin-top:6px;">
+    <button (click)="send()">Send</button>
+  </div>
+</div>
+

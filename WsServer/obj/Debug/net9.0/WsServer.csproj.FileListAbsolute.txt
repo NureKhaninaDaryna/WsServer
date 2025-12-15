@@ -1,0 +1,14 @@
+C:\Users\Daryna\Desktop\Study\WsServer\WsServer\bin\Debug\net9.0\WsServer.exe
+C:\Users\Daryna\Desktop\Study\WsServer\WsServer\bin\Debug\net9.0\WsServer.deps.json
+C:\Users\Daryna\Desktop\Study\WsServer\WsServer\bin\Debug\net9.0\WsServer.runtimeconfig.json
+C:\Users\Daryna\Desktop\Study\WsServer\WsServer\bin\Debug\net9.0\WsServer.dll
+C:\Users\Daryna\Desktop\Study\WsServer\WsServer\bin\Debug\net9.0\WsServer.pdb
+C:\Users\Daryna\Desktop\Study\WsServer\WsServer\obj\Debug\net9.0\WsServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daryna\Desktop\Study\WsServer\WsServer\obj\Debug\net9.0\WsServer.AssemblyInfoInputs.cache
+C:\Users\Daryna\Desktop\Study\WsServer\WsServer\obj\Debug\net9.0\WsServer.AssemblyInfo.cs
+C:\Users\Daryna\Desktop\Study\WsServer\WsServer\obj\Debug\net9.0\WsServer.csproj.CoreCompileInputs.cache
+C:\Users\Daryna\Desktop\Study\WsServer\WsServer\obj\Debug\net9.0\WsServer.dll
+C:\Users\Daryna\Desktop\Study\WsServer\WsServer\obj\Debug\net9.0\refint\WsServer.dll
+C:\Users\Daryna\Desktop\Study\WsServer\WsServer\obj\Debug\net9.0\WsServer.pdb
+C:\Users\Daryna\Desktop\Study\WsServer\WsServer\obj\Debug\net9.0\WsServer.genruntimeconfig.cache
+C:\Users\Daryna\Desktop\Study\WsServer\WsServer\obj\Debug\net9.0\ref\WsServer.dll
